@@ -1,0 +1,33 @@
+{
+  "name": "@pipeworx/mcp-faa-enplanements",
+  "version": "0.1.0",
+  "description": "FAA passenger boardings (enplanements) at U.S. commercial service airports.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./tools.json": "./tools.json",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "mcp-faa-enplanements": "bin/cli.js"
+  },
+  "files": ["bin/", "lib/", "tools.json", "server.json"],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["mcp", "mcp-server", "model-context-protocol", "pipeworx", "faa-enplanements"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pipeworx-io/mcp-faa-enplanements.git"
+  },
+  "mcpName": "io.github.pipeworx-io/faa-enplanements",
+  "pipeworx": {
+    "mode": "gateway",
+    "slug": "faa-enplanements",
+    "gatewaySlug": "faa-enplanements",
+    "sourceHash": "v1-403e71ef65b72a7ce2449c609a78ee08b174fd35d3aa50ac37ccd24fb1c4d958",
+    "sourceCommit": "86ebfa7d6576364fa257a6f27da28e5772931c40"
+  }
+}
